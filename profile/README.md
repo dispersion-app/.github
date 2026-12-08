@@ -1,14 +1,22 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-light.svg" />
-    <img alt="Dispersion — Probability-first golf caddie and course atlas" src="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-dark.svg" width="100%" />
-  </picture>
+  <a href="https://dispersion.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-light.svg" />
+      <img alt="Dispersion — Probability-first golf caddie and course atlas" src="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-dark.svg" width="100%" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
   <strong>Probability-first golf shot dispersion, on-course caddie, LiDAR green reader &amp; course atlas.</strong><br/>
-  <a href="https://dispersion.app">dispersion.app</a>
+  <a href="https://dispersion.app">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/orgs/dispersion-app/repositories">Repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/dispersion-app/.github/blob/main/SECURITY.md">Security</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/dispersion-app/.github/blob/main/CONTRIBUTING.md">Contributing</a>
 </p>
 
 ---
