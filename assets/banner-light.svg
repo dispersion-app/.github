@@ -52,6 +52,6 @@
     <text x="0" y="34" fill="#0B1F16" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="56" font-weight="700" letter-spacing="-1.6">Dispersion</text>
     <rect x="0" y="54" width="180" height="3" rx="1.5" fill="url(#accentLight)"/>
     <text x="0" y="88" fill="#14532D" fill-opacity="0.88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="20" font-weight="500" letter-spacing="-0.2">Probability-first golf caddie, LiDAR green reader &amp; satellite course atlas.</text>
-    <text x="0" y="118" fill="#475569" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="13.5" letter-spacing="0.4">iOS 27+ · watchOS · Rust Core · AWS Serverless Atlas · dispersion.app</text>
+    <text x="0" y="118" fill="#475569" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="13.5" letter-spacing="0.4">M.F. Miller Supply Co. · Bivariate Shot Dispersion · dispersion.mfmillersupplyco.com</text>
   </g>
 </svg>

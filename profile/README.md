@@ -1,41 +1,56 @@
-<p align="center">
-  <a href="https://dispersion.app">
+<div align="center">
+  <a href="https://dispersion.mfmillersupplyco.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-light.svg" />
-      <img alt="Dispersion — Probability-first golf caddie and course atlas" src="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-light.svg?v=2" />
+      <img alt="Dispersion — Bivariate shot dispersion and statistical golf course strategy" src="https://raw.githubusercontent.com/dispersion-app/.github/main/assets/banner-dark.svg?v=2" width="100%" />
     </picture>
   </a>
-</p>
 
-<p align="center">
-  <strong>Probability-first golf shot dispersion, on-course caddie, LiDAR green reader &amp; course atlas.</strong><br/>
-  <a href="https://dispersion.app">Website</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/orgs/dispersion-app/repositories">Repositories</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/dispersion-app/.github/blob/main/SECURITY.md">Security</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/dispersion-app/.github/blob/main/CONTRIBUTING.md">Contributing</a>
-</p>
+  <p>
+    <strong>Bivariate shot dispersion and statistical golf course strategy.</strong><br />
+    Built by <a href="https://mfmillersupplyco.com">M.F. Miller Supply Co.</a>
+  </p>
+
+  <p>
+    <a href="https://dispersion.mfmillersupplyco.com">Website</a>
+    &nbsp;·&nbsp;
+    <a href="https://mfmillersupplyco.com/products/dispersion">Product Overview</a>
+    &nbsp;·&nbsp;
+    <a href="https://mfmillersupplyco.com/field-notes/why-golf-averages-lie">Field Note</a>
+    &nbsp;·&nbsp;
+    <a href="https://status.mfmillersupplyco.com">Status</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/dispersion-app/.github/blob/main/SECURITY.md">Security</a>
+  </p>
+</div>
 
 ---
 
-### What we build
+### Overview
 
-Golfers rarely miss because they don't know their average 7-iron yardage — they miss because single-number averages hide dispersion, hazards, wind, elevation, and short-side risk. **Dispersion** models real bivariate shot patterns locally on iPhone, iPad, and Apple Watch, paired with an iPhone-first satellite course mapper and Pro LiDAR green/lie slope tools.
+Single-number club averages hide carry variance, lateral miss tendencies, hazards, and short-side risk. **Dispersion** models two-dimensional shot patterns locally on Apple devices and pairs offline golf course geometry with probability-first target selection — built with zero third-party trackers and local-first ownership by [M.F. Miller Supply Co.](https://mfmillersupplyco.com).
 
-### Open-Source Ecosystem
+### Public Open Repositories
 
-While our core iOS/watchOS app and cloud infrastructure remain private, we open-source the foundational math and open hardware/data specifications so golfers, researchers, and makers can inspect, test, and build alongside us:
+We publish our foundational probability math and open data/hardware specifications under permissive licenses so golfers, researchers, and builders can inspect, test, and reuse them directly:
 
 | Repository | License | Description |
-| :--- | :---: | :--- |
-| [`dispersion-math`](https://github.com/dispersion-app/dispersion-math) | MIT | Zero-dependency Swift + TypeScript bivariate Gaussian golf shot dispersion probability library with shared numerical parity vectors |
-| [`course-atlas-spec`](https://github.com/dispersion-app/course-atlas-spec) | MIT | Open JSON Schema for versioned golf course GeoJSON bundles &amp; open BLE club grip sensor advertising protocol (`D15P0001`) |
+| --- | :---: | --- |
+| [**course-atlas-spec**](https://github.com/dispersion-app/course-atlas-spec) | `MIT` | Open JSON Schema for versioned golf course geometry bundles (`v1` &amp; `v2`), incremental patches, and open BLE club grip sensor advertising specification (`D15P0001`). |
+| [**dispersion-math**](https://github.com/dispersion-app/dispersion-math) | `MIT` | Zero-dependency Swift and TypeScript bivariate Gaussian golf shot dispersion probability library with shared cross-language numerical parity vectors. |
 
 ### Principles
 
-* **Local-first ownership** — Your bag, sessions, rounds, and mapped courses work 100% offline.
-* **Honest math** — Probability, dispersion σ, expected strokes, and proximity baselines — transparent and verifiable.
-* **Accessible native craft** — Color-blind-safe palettes everywhere, 120fps Apple Maps metal rendering, and zero clutter.
+- **Local-first ownership** — Bag profiles, rounds, and course geometry work offline without mandatory accounts or subscriptions.
+- **Transparent math** — Bivariate Gaussian probability, sample standard deviation (`σ`), and club ranking backed by open, verifiable test vectors.
+- **Accessible native craft** — Color-blind-safe palettes, crisp map rendering, and zero interface clutter.
+
+### Links
+
+- **Dispersion Website:** [dispersion.mfmillersupplyco.com](https://dispersion.mfmillersupplyco.com)
+- **Studio Product Page:** [mfmillersupplyco.com/products/dispersion](https://mfmillersupplyco.com/products/dispersion)
+- **Field Note (*Why Single-Number Golf Averages Lie*):** [mfmillersupplyco.com/field-notes/why-golf-averages-lie](https://mfmillersupplyco.com/field-notes/why-golf-averages-lie)
+- **Live Service Status:** [status.mfmillersupplyco.com](https://status.mfmillersupplyco.com)
+- **Contributing &amp; Security:** [CONTRIBUTING.md](https://github.com/dispersion-app/.github/blob/main/CONTRIBUTING.md) · [SECURITY.md](https://github.com/dispersion-app/.github/blob/main/SECURITY.md)
+- **Contact:** [hello@mfmillersupplyco.com](mailto:hello@mfmillersupplyco.com)

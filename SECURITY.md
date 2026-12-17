@@ -1,6 +1,6 @@
 # Security Policy
 
-Dispersion (`dispersion.app`) takes the security of our open-source libraries, Course Atlas schema/infrastructure, and native Apple apps seriously.
+Dispersion (`dispersion.mfmillersupplyco.com`), a product of M.F. Miller Supply Co., takes the security of our open-source libraries, Course Atlas specifications, and native Apple apps seriously.
 
 ## Reporting a Vulnerability
 
